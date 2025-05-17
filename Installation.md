@@ -1,5 +1,3 @@
-# Installing Sine
-
 Sine offers two installation methods: **automatic** (recommended for most users) and **manual** (for advanced users or specific needs). Below, we guide you through both options to help you get Sine up and running with your Zen Browser.
 
 ## 🤖 Automatic Installation (Recommended)
