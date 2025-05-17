@@ -1,5 +1,5 @@
 Sine has two options of installation, automatic and manual. Although we recommend automatic to new users, some may prefer manual installation.
-### 🤖 Automatic (Recommended)
+### 🤖 Automatic
 For a simplistic installation of both fx-autoconfig and Sine, you can utilize Sine's automatic installer. In v1.1.1 and on, these installers are included with each release and there are versions for darwin x64 and arm, linux x64 and arm, and windows x64 (no arm support). I do want to point out that these installers do not have the code inside of them and rather the data is fetched from a url meaning that internet is needed even after downloading the installer (and you can't install old versions without manual installation).
 
 ### ✋ Manual
