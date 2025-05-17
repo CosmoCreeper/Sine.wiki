@@ -3,3 +3,6 @@ Here you can find installation guides, reasons to choose Sine, just what feature
 
 
 **STILL IN PROGRESS**
+
+##
+[Next: Installation](https://github.com/CosmoCreeper/Sine/wiki/Installation)
