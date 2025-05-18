@@ -6,7 +6,7 @@ Sine is a powerful extension that builds on Zen Mods, using **fx-autoconfig** (a
 
 ## 🤔 Why Choose Sine?
 
-Sine stands out by offering a unique blend of compatibility, user-friendly design, and practical features tailored for Zen Browser users. While there may be other solutions (I literally don't know), Sine combines these elements in a way that’s approachable and effective, with reliable support to help you along the way. (Sine is only for Zen and not for other browsers, if you are looking for cross-browser support, check out [Silkthemes](https://github.com/Silkbrush/zen-explorer))
+Sine stands out by offering a unique blend of compatibility, user-friendly design, and practical features tailored for Zen Browser users. While there may be other solutions (I literally don't know), Sine combines these elements in a way that’s approachable and effective, with reliable support to help you along the way.
 
 ## 🌈 What Features Does Sine Offer?
 
