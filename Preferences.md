@@ -1,6 +1,7 @@
 Sine comes with a whole new suite of tools regarding preference management. Let's check them out now!:
 
 - **Formatting (all types):** One of the best, new features is text formatting. This means you can now have bold, italic, and underlined letters in your label property. ~ for underline, * for italic, and ** for bold. (You may also use two backslashes to just type a * or ~ sign.)
+
   ```json
   [
     {
@@ -10,6 +11,7 @@ Sine comes with a whole new suite of tools regarding preference management. Let'
   ]
   ```
 - **Size (all types):** You can now use a size property to edit the font size of all sorts of stuff! (Works the same as a font size property)
+
   ```json
   [
     {
@@ -20,6 +22,7 @@ Sine comes with a whole new suite of tools regarding preference management. Let'
   ]
   ```
 - **Text:** Sine has a standalone text type for additional context and by using the combination of bold formatting and increased font sizes, you can create a header.
+
   ```json
   [
     {
@@ -30,6 +33,7 @@ Sine comes with a whole new suite of tools regarding preference management. Let'
   ]
   ```
 - **Separators:** And if you thought that headers weren't enough to keep your users on track, we have real separators to help too! These are also compatible with the label property to have text in your separator too.
+
   ```json
   [
     {
@@ -40,6 +44,7 @@ Sine comes with a whole new suite of tools regarding preference management. Let'
   ]
   ```
 - **The border property (string only):** If a user is inputting a color into a string input, usually they have to type it in and then check it out by seeing the usage of it in their browser. Using the border property, the user can type in their color and see it applied on the border around the string input live. Set the border property to value for it to have this behavior, you can also set it to a color to just have a static color.
+
   ```json
   [
     {
@@ -50,6 +55,7 @@ Sine comes with a whole new suite of tools regarding preference management. Let'
   ]
   ```
 - **The margin property (all types):** In order to have advanced formatting and neatness, we have added the margin property. You can set this to 20px, 1rem, 20px 4px 8px 6px, etc. It works just like a normal margin CSS property.
+
   ```json
   [
     {
@@ -60,6 +66,7 @@ Sine comes with a whole new suite of tools regarding preference management. Let'
   ]
   ```
 - **The conditions and operator properties (all types):** Isn't it annoying that a setting has to display all the time? What if you could hide it when another setting is not equal to something or is equal to something? Well now you can using the conditions and operator properties! (operator defaults to OR and conditions can be nested):
+
   ```json
   [
     {
