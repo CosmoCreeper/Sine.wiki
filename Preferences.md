@@ -90,7 +90,7 @@ Sine comes with a whole new suite of tools regarding preference management. Let'
   As you might have guessed, the operator property is the AND or OR condition, so whether or not the conditions should this and that or this or that. (&& or || in JS)\
   As for the conditions property, it is an array that contains objects which contain if or not properties so if this or if not that. The conditions property is also nestable so it can have an object which contains more conditions and operator properties. (This is an advanced logical operators system so don't worry if you don't understand it right away.)
 - **The restart property (all types):** When a user changes preferences that require the browser to restart to take effect, the user gets no indication. Well, that's what this property does. This property, when set to true, will let the user know to restart their browser when changing the value of the preference.
-  ```
+  ```json
   [
     {
       "type": "checkbox",
