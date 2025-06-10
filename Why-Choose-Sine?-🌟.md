@@ -10,4 +10,4 @@ Sine stands out by offering a unique blend of compatibility, user-friendly desig
 
 ## 🌈 What Features Does Sine Offer?
 
-Sine brings a variety of features to enhance your browsing experience. For a full list, check out the [Sine Features page](https://github.com/CosmoCreeper/Sine/wiki/Features).
+Sine brings a variety of features to enhance your browsing experience, details of which are located throughout the wiki.
