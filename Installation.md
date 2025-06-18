@@ -64,6 +64,6 @@ Manual installation offers two approaches: building the installer from source or
 
 ### Alternative: Build the Installer from Source
 If you prefer to build the automatic installer yourself:
-- Clone the Sine repository and navigate to the `auto-installers` directory.
-- Run the `.bat` (Windows) or `.sh` (Linux/macOS) script to generate installers for each supported platform.
+- Clone the Sine repository and navigate to the `deployment/auto-installers` directory.
+- Run the `.bat` (Windows) or `.sh` (Linux/macOS) script to generate installers for each supported platform (you must have the .NET building tool installed.)
 - Use the generated installer as described in the **Automatic Installation** section.
