@@ -42,7 +42,7 @@ Manual installation offers two approaches: building the installer from source or
 ### Steps for Manual Installation
 
 1. **Locate Zen’s Installation Directory**:
-   - Find the folder where Zen Browser is installed on your system (e.g., `C:\Program Files\Zen` on Windows).
+   - Find the folder where Zen Browser is installed on your system (e.g., `C:\Program Files\Zen Browser` on Windows).
 
 2. **Set Up fx-autoconfig**:
    - In the Zen installation directory, add or replace the `config.js` file with [this one from the fx-autoconfig repository](https://github.com/MrOtherGuy/fx-autoconfig/blob/master/program/config.js).
