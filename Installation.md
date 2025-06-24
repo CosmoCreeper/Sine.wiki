@@ -54,7 +54,7 @@ Manual installation offers two approaches: building the installer from source or
    - In the table, find **Profile Folder** and click **Open Folder** to access your current profile directory.
    - Inside the profile folder, navigate to the `chrome` directory (create it if it doesn’t exist).
    - Copy all files and folders from [this fx-autoconfig chrome directory](https://github.com/MrOtherGuy/fx-autoconfig/tree/master/profile/chrome) into the `chrome` directory.
-   - Now, inside of the JS folder, put [this file](https://github.com/CosmoCreeper//Sine/tree/main/sine.uc.mjs).
+   - Now, inside of the JS folder, extract [this zip](https://github.com/CosmoCreeper//Sine/tree/main/deployment/engine.zip).
 
 4. **Clear Zen’s Startup Cache**:
    - Return to `about:support` in Zen.
